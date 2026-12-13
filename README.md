@@ -25,17 +25,19 @@ My goal is to grow into a SOC analyst role (Incident Response), contribute to st
   - Junior Cybersecurity Analyst Career Path Exam
 
 ## Projects
+- <a href="https://github.com/Rashad635/Potential-password-spray-and-suspicious-administrator-logon">Investigation Report: Potential password spray and suspicious administrator logon</a>
+- <a href="https://github.com/Rashad635/Investigation-Report-An-active-MalPack-hacktool-was-detected">Investigation Report: An active 'MalPack' hacktool was detected</a>
+-  <a href="https://github.com/Rashad635/Incident-Investigation-Report-Suspicious-activity-on-three-endpoints">Incident Investigation Report: Suspicious activity on three endpoints</a>
+-  <a href="https://github.com/Rashad635/Incident-Investigation-Report/blob/main/README.md">Incident Investigation Report: Identity - Potential Credential Stuffing </a>
+-  <a href="https://github.com/Rashad635/Incident-Investigation-Report-Haldric-Domain-Compromise-Data-Exfiltration">Incident Investigation Report: Haldric-Domain-Compromise-Data-Exfiltration</a>
+-  <a href="https://github.com/Rashad635/Malware-Analysis-Report-BYOVD-Process-Injection-Cryptojacking-Stager">Malware Analysis Report</a>
+-  <a href="https://github.com/Rashad635/Email-Investigation-Report-Duolingo-Impersonation">Email Investigation Report: Duolingo Impersonation</a>
+-  <a href="https://github.com/Rashad635/Multiple-Source-Failed-Logons-and-Suspicious-Administrator-Authentication">Investigation Report: Multiple-Source Failed Logons and Suspicious Administrator Authentication</a>
+-  <a href="https://github.com/Rashad635/AD-Splunk-Wazuh-SOAR-Enterprise-Security-Lab">AD + Splunk + Wazuh + SOAR Enterprise Security Lab</a>
 -  <a href="https://github.com/Rashad635/WiFi-Attack-Lab/blob/main/README.md">WiFi attack lab</a>
 -  <a href="https://github.com/Rashad635/nmap-reconnaissance-and-basic-vulnerability-discovery-lab/tree/main/README.md">Nmap reconnaissance and basic vulnerability discovery lab</a>
 -  <a href="https://github.com/Rashad635/Phishing-attack-using-Zphisher/blob/main/README.md">Phishing attack lab</a>
 -  <a href="https://github.com/Rashad635/Bash-Authentication-System-Lab/blob/main/README.md">Bash Scripting: Authentication System Lab</a>
--  <a href="https://github.com/Rashad635/Incident-Investigation-Report/blob/main/README.md">Incident Investigation Report: Identity - Potential Credential Stuffing </a>
--  <a href="https://github.com/Rashad635/Malware-Analysis-Report-BYOVD-Process-Injection-Cryptojacking-Stager">Malware Analysis Report</a>
--  <a href="https://github.com/Rashad635/Incident-Investigation-Report-Suspicious-activity-on-three-endpoints">Incident Investigation Report: Suspicious activity on three endpoints</a>
--  <a href="https://github.com/Rashad635/Incident-Investigation-Report-Haldric-Domain-Compromise-Data-Exfiltration">Incident Investigation Report: Haldric-Domain-Compromise-Data-Exfiltration</a>
--  <a href="https://github.com/Rashad635/AD-Splunk-Wazuh-SOAR-Enterprise-Security-Lab">AD + Splunk + Wazuh + SOAR Enterprise Security Lab</a>
--  <a href="https://github.com/Rashad635/Email-Investigation-Report-Duolingo-Impersonation">Email Investigation Report: Duolingo Impersonation</a>
--  <a href="https://github.com/Rashad635/Multiple-Source-Failed-Logons-and-Suspicious-Administrator-Authentication">Investigation Report: Multiple-Source Failed Logons and Suspicious Administrator Authentication</a>
 - <a href="https://github.com/Rashad635/Weekly-cybersecurity-and-SOC-digest-25-October-to-1-November-2026">Weekly cybersecurity and SOC digest 25 October - 1 November 2026</a>
 
 ## Current focus & hands-on labs
