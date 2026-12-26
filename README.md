@@ -2,15 +2,15 @@
 
 **Aspiring Cybersecurity Analyst**, UAE
 
-IT support personnel transitioning into cybersecurity with a focus on understanding how systems are attacked, detected, and secured in real environments. I am building practical skills across defensive and offensive areas through consistent hands-on work and structured learning.
+Security-focused IT professional with 8+ years of technical support experience, a Diploma in Computer Science, and CompTIA Security+. Trained in Splunk, Microsoft Defender XDR, alert triage, incident investigation, and MITRE ATT&CK mapping. Seeking a SOC Analyst role to support threat detection and incident response.
 
-My goal is to grow into a SOC analyst role (Incident Response), contribute to strengthening security, improving detection, and supporting resilient systems, and later expand into offensive security.
+My goal is to grow into a SOC analyst role (Incident Response), contribute to strengthening security, improving detection, and supporting resilient systems.
 
 ## What I've achieved so far
 - **Diploma in Computer Science** – New Life College, Ghana
 - **CompTIA Security+ Certification** - CompTIA
-- **MYDFIR SOC Analyst Course** - MYDFIR Forge Community
-- **Full Cybersecurity course from 0. Ethical Hacking & Defense** - Udemy 
+- **MYDFIR SOC Analyst Certification** - MYDFIR Forge Community
+- **Cybersecurity Course** - Udemy 
 - **Cisco Networking Academy Badges** (verified on [Credly](https://www.credly.com/users/mohammed-rashad-abdallah/badges#credly)):  
   - Introduction to Cybersecurity  
   - Endpoint Security
@@ -42,20 +42,15 @@ My goal is to grow into a SOC analyst role (Incident Response), contribute to st
 - <a href="https://github.com/Rashad635/Weekly-cybersecurity-and-SOC-digest-25-October-to-1-November-2026">Weekly cybersecurity and SOC digest 25 October - 1 November 2026</a>
 
 ## Current focus & hands-on labs
-- Wireshark Master Class (Chris Greer)
-- Building a public portfolio on GitHub with weekly write-ups, screenshots, and Anki flashcards for retention
-- Wazuh and Splunk SIEM lab setup
-- Active Directory, simulated attacks and investigations
-- DFIR Course - MYDFIR Forge Community
+- Incident Investigation and report writing | Microsoft XDR, and Splunk
+- MYDFIR Forge | SOC Analyst Community (Community Contributor)
 
 ## My Goals
 
 - Develop practical **SOC Analyst** skills in log analysis, incident response, threat detection, and documentation
-- Continue building hands-on labs and completing **CTFs** to strengthen practical cybersecurity skills 
 - Eventually contribute to **Blue Team** projects within the cybersecurity community
 
 I believe in **SOC**, **strong defense-in-depth**, and **continuous documentation.**
-Everything I do is in controlled lab environments, never on unauthorized systems.
 
 Feel free to check my:
 
@@ -72,20 +67,14 @@ Open to connecting, feedback, or collaboration!
 I am building toward a junior SOC analyst role through structured courses and hands-on labs.  
 The table below shows what I have completed, what I am actively working on, and what I plan to learn next.
 
-### Core skills and completed labs
+### Core skills
 
-| Skill | Project or Lab | Status |
-|------|---------------|---------------------|
-| Home Lab Setup and Kali Linux Usage | Kali Linux VM | Active. Use for labs |
-| Wi-Fi Deauthentication Attack | WiFi attack lab | Completed on personal test network |
-| WPA and WPA2 Handshake Capture and Crack | Aircrack-ng lab using 4-way handshake and rockyou.txt | Completed successfully on personal router |
-| Packet Capture and Analysis | Wireshark analysis of EAPOL 4-way handshake | Verified all handshake messages |
-| Nmap reconnaissance and basic vulnerability discovery lab | Nmap scanning with service version detection and vulnerability lookup using searchsploit | Completed. Performed host discovery, port scanning, service enumeration, version detection, and mapped services to known vulnerabilities |
-| Bash Scripting | Bash Authentication System Lab | Completed successfully using Nano text editor kali linux |
-| Phishing attack | Phishing attack lab | Completed successfully using zphisher on kali linux |
-| Incident Investigation Report | Microsoft XDR lab | Completed successfully using Microsoft sentinel Mittre Att&ck and OSINT |
-| Incident Investigation Report | Splunk lab | Completed successfully using Splunk, Mittre Att&ck and OSINT |
-| Malware Analyst | Windows | Completed successfully using PEStudio, Process Monitor, Regshot, Autorun, Capa, DIE, Fakenet, and Wireshark |
+| Skill | Tool |
+|------|---------------|
+| Home Lab Setup and Kali Linux Usage | Kali Linux VM |
+| Packet Capture and Analysis | Wireshark|
+| Incident Investigation Report | Microsoft XDR, Splunk, Wazuh |
+| Malware Analyst | PEStudio, Process Monitor, Regshot, Autorun, Capa, DIE, Fakenet, and Wireshark |
 
 
 ## Tools I Use in My Cybersecurity Journey  
