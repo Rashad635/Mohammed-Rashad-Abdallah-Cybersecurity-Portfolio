@@ -30,6 +30,7 @@ My goal is to grow into a SOC analyst role (Incident Response), contribute to st
 -  <a href="https://github.com/Rashad635/Incident-Investigation-Report-Suspicious-activity-on-three-endpoints">Incident Investigation Report: Suspicious activity on three endpoints</a>
 -  <a href="https://github.com/Rashad635/Incident-Investigation-Report/blob/main/README.md">Incident Investigation Report: Identity - Potential Credential Stuffing </a>
 -  <a href="https://github.com/Rashad635/Incident-Investigation-Report-Haldric-Domain-Compromise-Data-Exfiltration">Incident Investigation Report: Haldric-Domain-Compromise-Data-Exfiltration</a>
+-  <a href="https://github.com/Rashad635/Investigation-Report-Masscan-malware-was-detected-on-a-domain-controller">Incident Investigation Report: Masscan malware was detected on a domain controller</a>
 -  <a href="https://github.com/Rashad635/Malware-Analysis-Report-BYOVD-Process-Injection-Cryptojacking-Stager">Malware Analysis Report</a>
 -  <a href="https://github.com/Rashad635/Email-Investigation-Report-Duolingo-Impersonation">Email Investigation Report: Duolingo Impersonation</a>
 -  <a href="https://github.com/Rashad635/Multiple-Source-Failed-Logons-and-Suspicious-Administrator-Authentication">Investigation Report: Multiple-Source Failed Logons and Suspicious Administrator Authentication</a>
