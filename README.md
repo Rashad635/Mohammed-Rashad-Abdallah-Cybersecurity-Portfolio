@@ -82,10 +82,11 @@ Open to connecting, feedback, or collaboration!
 </div>
 
 ## SIEM
+
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Splunk-FFD700?&style=for-the-badge&logo=tryhackme&logoColor=#00FF9F" />
-    <img src="https://img.shields.io/badge/-Wazuh-000000?style=for-the-badge&logoColor=#00FF9F" />
+    <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+    <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
+    <img src="https://img.shields.io/badge/Wazuh-0266A0?style=for-the-badge&logo=wazuh&logoColor=white" />
 </div>
 
 
