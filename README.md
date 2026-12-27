@@ -73,20 +73,12 @@ Open to connecting, feedback, or collaboration!
 | OSINT | VirusTotal, AbuseIPDB, IPInfo, WhoIs DomainTools, NsLookup, ZoomEye, URLScan, Shodan, Cisco Talos Intelligence |
 | Frameworks | MITRE ATT&CK, SANS, NIST, Cyber Kill Chain, Pyramid of Pain |
 
-## Network
-<div>
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Aircrack--ng-557C94?&style=for-the-badge&logo=linux&logoColor=white" />
-    <img src="https://img.shields.io/badge/-TryHackMe-000000?&style=for-the-badge&logo=tryhackme&logoColor=#00FF9F" />
-</div>
-
 ## Endpoint
+
 <div>
-    <img src="https://img.shields.io/badge/-VirtualBox-183A61?&style=for-the-badge&logo=virtualbox&logoColor=white" />
-    <img src="https://img.shields.io/badge/-VMware-607078?&style=for-the-badge&logo=vmware&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Kali_Linux-557C94?&style=for-the-badge&logo=kalilinux&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Windows_Target_VM-0078D6?&style=for-the-badge&logo=windows&logoColor=white" />
-    <img src="https://img.shields.io/badge/-TryHackMe_Endpoint_Labs-000000?&style=for-the-badge&logo=tryhackme&logoColor=#00FF9F" />
+    <img src="https://img.shields.io/badge/Windows_Host-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+    <img src="https://img.shields.io/badge/Windows_Active_Directory-003D73?style=for-the-badge&logo=microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
 </div>
 
 ## SIEM
