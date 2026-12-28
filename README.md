@@ -2,7 +2,7 @@
 
 **Aspiring Cybersecurity Analyst**, UAE
 
-Security-focused IT professional with 8+ years of technical support experience, a Diploma in Computer Science, and CompTIA Security+. Trained in Splunk, Microsoft Defender XDR, alert triage, incident investigation, and MITRE ATT&CK mapping. Seeking a SOC Analyst role to support threat detection and incident response.
+Security-focused IT professional with 8+ years of technical support experience, a Diploma in Computer Science, and CompTIA Security+. Trained in Splunk, Microsoft Defender XDR, alert triage, incident investigation, and report writing. Seeking a SOC Analyst role to support threat detection and incident response.
 
 My goal is to grow into a SOC analyst role (Incident Response), contribute to strengthening security, improving detection, and supporting resilient systems.
 
